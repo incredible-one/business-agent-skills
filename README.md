@@ -25,14 +25,13 @@ Most public agent prompts are two-sentence demos that break the moment they hit 
 - **Plain Markdown, zero lock-in:** Every workflow reads and writes ordinary files (`.md`, `.xlsx`, `.csv`, `.pdf`) you can open in Finder, Explorer, Excel, or Obsidian.
 
 ```mermaid
-flowchart LR
-    A["Trigger (on demand or scheduled routine)"] --> B["Read local Space, mail, calendar & files"]
-    B --> C["Validate edge cases & deduplicate"]
-    C --> D["Write drafts, sheets or Markdown report"]
-    D --> E{{"External send, submit or write?"}}
-    E -- "Yes" --> F["Pause & show approval table to human"]
-    F -- "Approved" --> G["Execute & log confirmation ID"]
-    E -- "No (read/draft)" --> H["Deliver summary in chat"]
+flowchart TD
+    A["1. Trigger (on demand or weekly routine)"] --> B["2. Read local Space, mail, calendar & files"]
+    B --> C["3. Validate edge cases, deduplicate & write local drafts/sheets"]
+    C --> D{{"External send, submit, payment or write?"}}
+    D -- "Yes (approval gate)" --> E["Pause & show verification table to human"]
+    E -- "Approved" --> F["Execute action & log confirmation ID"]
+    D -- "No (read / draft only)" --> G["Deliver summary in chat"]
 ```
 
 ## How to use

@@ -153,6 +153,10 @@ cp -R business-agent-skills/skills/finance-and-bookkeeping/supplier-invoice-file
 | [`shareable-client-portal-page`](skills/builders-and-local-space/shareable-client-portal-page/SKILL.md) | Turn local project scope Markdown and Excel estimate rows into a clean, self-contained single-file HTML client proposal page with an interactive cost breakdown. | Local Files, Markdown, Excel, CSV, HTML, Browser | Approval gate |
 | [`sop-from-screen-notes`](skills/builders-and-local-space/sop-from-screen-notes/SKILL.md) | Convert rough step-by-step walkthrough notes, Loom transcripts, or screen capture notes into a clean, reusable SKILL.md file with explicit approval gates. | Local Files, Markdown | Read / draft only |
 | [`supplier-portal-order-checker`](skills/builders-and-local-space/supplier-portal-order-checker/SKILL.md) | Check open purchase order numbers against supplier web portals in the browser and update a local order-tracking sheet with current ETAs and delivery exceptions. | Browser, Local Files, Excel, CSV, Google Sheets, Gmail, Outlook | Approval gate |
+## Companion starter vault
+
+Want a ready-to-clone Obsidian / Markdown workspace (company rules, pricing, clients, projects, finance trackers, and scheduled routines) wired to these skills? See our companion MIT repo: [incredible-one/obsidian-business-os](https://github.com/incredible-one/obsidian-business-os).
+
 ## Contributing
 
 Have a repeatable business workflow that saved your team real hours? Open a pull request following [CONTRIBUTING.md](CONTRIBUTING.md). We accept practical skills with concrete inputs, real edge cases, and clear human-approval gates.
